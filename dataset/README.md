@@ -22,3 +22,4 @@ Tám tệp CSV UTF-8 tạo từ [dữ liệu mẫu](../apps/api/app/seed.py) tro
 - r3 cần 2 ghế. Cả t1 và t2 đáp ứng.
 
 Tổng cộng 4 trong 12 cặp đủ điều kiện. Đây là kết quả trước khi duyệt phân công.
+[Tải Excel gồm trang tổng quan và 8 bảng dữ liệu](FleetFlow.xlsx?raw=true)
