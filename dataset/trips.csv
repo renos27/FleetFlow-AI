@@ -1,0 +1,5 @@
+﻿id,code,vehicle_id,driver_id,status,current_seq,seats,kg,m3
+t1,FF-K01,v1,d1,in_progress,1,16,0.0,0.0
+t2,FF-K02,v2,d2,planned,0,16,0.0,0.0
+t3,FF-T01,v3,d3,in_progress,1,0,2000.0,12.0
+t4,FF-T02,v4,d4,planned,0,0,3500.0,18.0

@@ -1,0 +1,9 @@
+.ff-score{margin:14px 0;padding:14px;background:#edf5ed;color:#193f33;border-radius:10px;font-size:14px;line-height:1.5}
+.ff-score>div,.ff-score details dl>div{display:flex;justify-content:space-between;gap:6px 14px;align-items:baseline;flex-wrap:wrap}
+.ff-score>div strong{font-size:20px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.ff-score summary{cursor:pointer;padding:10px 0;color:#225440;font-weight:600}
+.ff-score details dl{display:grid;gap:8px;margin:0 0 10px}
+.ff-score details dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}
+.ff-score p{margin:0;color:#2c4f42;overflow-wrap:anywhere}
+.ff-score>p{border-top:1px solid #c8dccf;padding-top:10px}
+@media(max-width:550px){.ff-score details dl>div{border-bottom:1px solid #c8dccf;padding-bottom:5px}}

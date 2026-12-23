@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 308 64" width="308" height="64" role="img" aria-label="FleetFlow"><rect width="64" height="64" rx="17" fill="#103F34"/>
+<path d="M11 44l5-19c2-7 7-11 15-11h11l1-6 13 11-18 11 1.5-6H31c-3 0-5 1-6 5l-4 15Z" fill="#CEFA87"/>
+<path d="M24 42l1.5-6c.5-2 2-3 4-3H46l-9 9Z" fill="#FAFFEB"/>
+<circle cx="15" cy="50" r="5" fill="#CEFA87"/><g transform="translate(80 6)" fill="none" stroke="#103F34" stroke-width="6.7" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M5 44V16Q5 5 15 5h2M1 20h13M27 5v39"/>
+ <path d="M57 42c-9 6-20 1-20-10 0-16 22-17 22-1H38m50 11c-9 6-20 1-20-10 0-16 22-17 22-1H69"/>
+ <path d="M103 10v25q0 10 10 9m-15-24h15M126 44V16q0-11 10-11h2m-16 15h13m13-15v39"/>
+ <ellipse cx="170" cy="32" rx="12" ry="12.5"/>
+ <path d="M190 20l8 24 8-23 8 23 8-24"/>
+</g></svg>

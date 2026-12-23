@@ -1,0 +1,5 @@
+﻿id,plate,name,kind,seats,kg,m3,status,features
+v1,51B-482.16,Thaco Garden 16,passenger,16,0.0,0.0,active,[]
+v2,51B-629.38,Ford Transit 16,passenger,16,0.0,0.0,active,[]
+v3,51C-783.24,Isuzu QKR 2 tấn,cargo,0,2000.0,12.0,active,[]
+v4,51C-945.67,Hyundai Mighty 3.5 tấn,cargo,0,3500.0,18.0,active,[]

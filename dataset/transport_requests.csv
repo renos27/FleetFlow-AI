@@ -1,0 +1,4 @@
+﻿id,code,kind,pickup_id,dropoff_id,pickup_earliest,pickup_latest,delivery_latest,seats,kg,m3,status,goods
+r1,YC-001,passenger,l2,l4,2026-10-20T10:00:00+07:00,2026-10-20T10:45:00+07:00,2026-10-20T16:00:00+07:00,5,0.0,0.0,pending,[]
+r2,YC-002,cargo,l2,l4,2026-10-20T10:00:00+07:00,2026-10-20T10:45:00+07:00,2026-10-20T16:00:00+07:00,0,200.0,2.0,pending,[]
+r3,YC-003,passenger,l3,l4,2026-10-20T11:45:00+07:00,2026-10-20T12:30:00+07:00,2026-10-20T16:00:00+07:00,2,0.0,0.0,pending,[]

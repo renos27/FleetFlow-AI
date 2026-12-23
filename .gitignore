@@ -1,0 +1,10 @@
+.env*
+*.db*
+*.sqlite*
+*.log
+__pycache__/
+node_modules/
+dist/
+/data/
+.venv/
+*.tsbuildinfo

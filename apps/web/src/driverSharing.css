@@ -1,0 +1,9 @@
+.ff-driver-gps{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px;margin:0 0 16px;background:#f1f7f1;border:1px solid #c4d8c8;border-radius:12px;color:#173c30;line-height:1.5;overflow-wrap:anywhere}
+.ff-driver-gps>div{flex:1 1 340px;min-width:0}
+.ff-driver-gps strong,.ff-driver-gps label{display:flex;align-items:center;gap:8px}
+.ff-main .ff-driver-gps label{flex-direction:row;justify-content:flex-start;font-size:14px;min-height:44px;cursor:pointer;font-weight:600}
+.ff-driver-gps input[type=checkbox]{width:18px;height:18px;accent-color:#256147;margin:0}
+.ff-driver-gps p{margin:4px 0}
+.ff-driver-gps small{display:block;color:#445f50;font-size:14px}
+.ff-driver-gps .ff-button{min-height:44px;height:auto;white-space:normal}
+@media(max-width:600px){.ff-driver-gps{padding:14px}.ff-driver-gps .ff-button{width:100%}}

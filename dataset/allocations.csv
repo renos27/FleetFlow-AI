@@ -1,0 +1,6 @@
+﻿trip_id,pickup_seq,dropoff_seq,seats,kg,m3,status
+t1,2,4,8,0.0,0.0,assigned
+t1,3,4,6,0.0,0.0,assigned
+t2,2,4,10,0.0,0.0,assigned
+t3,2,4,0,1500.0,11.0,assigned
+t4,2,4,0,1000.0,10.0,assigned
